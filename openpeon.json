@@ -1,0 +1,137 @@
+{
+  "cesp_version": "1.0",
+  "name": "sc_probe",
+  "display_name": "Protoss Probe (StarCraft II)",
+  "version": "1.0.0",
+  "author": {
+    "name": "dmurai",
+    "github": "dmurai"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/probe_ready0.mp3",
+          "label": "Probe ready",
+          "sha256": "c41afde3c0c51e1c71c1d950ff66623a40b86dfeabb66e0e34484199e533304a"
+        },
+        {
+          "file": "sounds/probe_ready1.mp3",
+          "label": "Probe ready",
+          "sha256": "3c1998cc9dd7174e509cd0c9b9e480606a59410479ea6220eef485ffaedde0c4"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/probe_yes0.mp3",
+          "label": "Probe acknowledges",
+          "sha256": "5de884ed331c7d06e071141fa3142e359a021cdd387919a8544bca53e01df1ef"
+        },
+        {
+          "file": "sounds/probe_yes1.mp3",
+          "label": "Probe acknowledges",
+          "sha256": "f0dd9cd9b117ba8bb31b29377962176582c31efae396f3afe579200d3c2c7503"
+        },
+        {
+          "file": "sounds/probe_yes2.mp3",
+          "label": "Probe acknowledges",
+          "sha256": "62306d7f7f3d26dd26751780418f8012ea66cb1246b37ddf79fb6e42828b3f23"
+        },
+        {
+          "file": "sounds/probe_yes3.mp3",
+          "label": "Probe acknowledges",
+          "sha256": "62671c8d9b1e010df0823487835fbbd5b4acd5673c97db7cff8bbed4c122f8c2"
+        },
+        {
+          "file": "sounds/probe_what0.mp3",
+          "label": "Probe what",
+          "sha256": "5a71d8b8e0862e2de616e3ac5b47b78ad6b47d9ca079198324527c3516ddcfa0"
+        },
+        {
+          "file": "sounds/probe_what1.mp3",
+          "label": "Probe what",
+          "sha256": "9e9a269d0ed739803f3f9c6888776feaa89b610c25d02df525d5e010c04607ae"
+        },
+        {
+          "file": "sounds/probe_what2.mp3",
+          "label": "Probe what",
+          "sha256": "d3a154fe75abdb780ccc3ed4ddddae0fcb7f044501b4c7557098a48194730a7e"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/probe_sm_voxthanks1.mp3",
+          "label": "Probe thanks",
+          "sha256": "ad3ba0daf391fe4c79effcc229d8b53c4c81c2634da81fb5e66eff0e3a7e37c2"
+        },
+        {
+          "file": "sounds/probe_sm_voxthanks5.mp3",
+          "label": "Probe thanks",
+          "sha256": "b0889a5f1b11c5e7ea8696546b03899a8001f923f11ab2fe6f8830197391bde0"
+        },
+        {
+          "file": "sounds/probe_sm_voxgeneric1.mp3",
+          "label": "Probe chirp",
+          "sha256": "5f2a19c95d7c6edeb542752c22be88dba0a3f54c0e8c2058472a38c4edf694b9"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/probe_sm_voxow1.mp3",
+          "label": "Probe ow",
+          "sha256": "97b43f182475aec7030d888f528958c2546d99bbf411a19f027242994c0d03fa"
+        },
+        {
+          "file": "sounds/probe_sm_voxow2.mp3",
+          "label": "Probe ow",
+          "sha256": "6f9242b9cc9cfb52bdf2eabc39f600495cfa83110b935f6275df477df217f43f"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/probe_pissed0.mp3",
+          "label": "Probe annoyed",
+          "sha256": "d0d402a7b716b6793fdbfb1a3c0ca43c2a9d60ad982e53f3276427338803ae94"
+        },
+        {
+          "file": "sounds/probe_pissed1.mp3",
+          "label": "Probe annoyed",
+          "sha256": "4dc3657eb095c235f44153e9b1111dca9553b5cdcb820737c6ade9b388b5d9d3"
+        },
+        {
+          "file": "sounds/probe_sm_voxwoah1.mp3",
+          "label": "Probe woah",
+          "sha256": "1ba9e13d397bf003cbcf6a8a78532fba9687d4aaf8558b18987c04c931b601a8"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/probe_sm_sputter1.mp3",
+          "label": "Probe sputtering",
+          "sha256": "5a1800f2be89a4da58f581114a8e3c789262882ab0eaa0c32068c529a84c94ff"
+        }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        {
+          "file": "sounds/probe_sm_voxlaugh1.mp3",
+          "label": "Probe laughing",
+          "sha256": "d1d96ed7dfd3afb6d1b206b488e8d54628caa5fab13a4f3c9e125ea2c21cfd7e"
+        }
+      ]
+    }
+  }
+}
