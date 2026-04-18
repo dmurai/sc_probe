@@ -124,6 +124,15 @@
         }
       ]
     },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/probe_death0.mp3",
+          "label": "Probe destroyed",
+          "sha256": "656d5a73e3c1d49a245ddf26371d2da7aecef5d3473152476b45630870abaa9f"
+        }
+      ]
+    },
     "session.end": {
       "sounds": [
         {
